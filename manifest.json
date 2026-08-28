@@ -1,0 +1,12 @@
+{
+  "name": "Mücevher Eşleştirme",
+  "short_name": "Mücevher",
+  "description": "Maden temalı match-3 mücevher eşleştirme bulmaca oyunu",
+  "start_url": "/Maden-oyunu/",
+  "id": "/Maden-oyunu/",
+  "scope": "/Maden-oyunu/",
+  "display": "standalone",
+  "background_color": "#2a1a4a",
+  "theme_color": "#7b4de0",
+  "icons": []
+}
